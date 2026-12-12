@@ -1,13 +1,12 @@
 [package]
 name = "qubit-argument"
-version = "0.4.13"
+version = "0.5.0"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.100.1"
 authors = ["Haixing Hu <starfish.hu@gmail.com>"]
 license = "Apache-2.0"
 repository = "https://github.com/qubit-ltd/rs-argument"
 description = "Structured, ownership-preserving argument validation for Rust applications"
-homepage = "https://github.com/qubit-ltd/rs-argument"
 documentation = "https://docs.rs/qubit-argument"
 readme = "README.md"
 keywords = ["argument", "validation", "utility", "qubit"]

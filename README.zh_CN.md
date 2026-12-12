@@ -3,7 +3,7 @@
 [![Rust CI](https://github.com/qubit-ltd/rs-argument/actions/workflows/ci.yml/badge.svg)](https://github.com/qubit-ltd/rs-argument/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://qubit-ltd.github.io/rs-argument/coverage-badge.json)](https://qubit-ltd.github.io/rs-argument/coverage/)
 [![Crates.io](https://img.shields.io/crates/v/qubit-argument.svg?color=blue)](https://crates.io/crates/qubit-argument)
-[![Rust](https://img.shields.io/badge/rust-1.94+-blue.svg?logo=rust)](https://www.rust-lang.org)
+[![Rust](https://img.shields.io/badge/rust-1.100.1+-blue.svg?logo=rust)](https://www.rust-lang.org)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![English Document](https://img.shields.io/badge/Document-English-blue.svg)](README.md)
 
@@ -33,12 +33,12 @@ Qubit Argument 提供扩展 trait 和职责单一的检查函数，用于校验�
 
 ```toml
 [dependencies]
-qubit-argument = "0.4"
+qubit-argument = "0.5"
 ```
 
 ```toml
 [dependencies]
-qubit-argument = { version = "0.4", features = ["regex"] }
+qubit-argument = { version = "0.5", features = ["regex"] }
 ```
 
 ## 用户指南
